@@ -1,0 +1,46 @@
+/* wrapper */
+.custom-dropdown {
+  margin: 20px;
+}
+
+/* toggle button */
+.custom-dropdown .dropdown-toggle {
+  background-color: #0077b5;   /* LinkedIn Blue */
+  border-radius: 8px;
+  font-weight: bold;
+  padding: 8px 16px;
+  border: none;
+}
+.custom-dropdown .dropdown-toggle::after {
+  vertical-align: middle;   /* centers vertically */
+  margin-left: 8px; 
+  /* margin-top: 0.6em;       spacing from text */
+}
+
+
+/* hover effect on button */
+.custom-dropdown .dropdown-toggle:hover {
+  background-color: #005582;
+}
+
+/* dropdown menu */
+.custom-dropdown .dropdown-menu {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* dropdown items */
+.custom-dropdown .dropdown-item {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* hover on items */
+.custom-dropdown .dropdown-item:hover {
+  background-color: #0077b5;
+  color: #fff;
+}
